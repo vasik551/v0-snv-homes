@@ -5,10 +5,30 @@ import { RegisterServiceWorker } from './register-sw'
 import { fontDisplay, fontSans } from './fonts'
 import './globals.css'
 
+// TODO: replace with the real production domain once live.
+const SITE_URL = 'https://www.snvhomes.co.uk'
+
 export const metadata: Metadata = {
-  title: 'SNV Homes | Luxury Property Rentals',
-  description: 'Experience luxury living with SNV Homes. Premium property rentals with indoor heated pools, professional games rooms, and stunning Suffolk countryside views.',
+  metadataBase: new URL(SITE_URL),
+  title: 'SNV Homes | Luxury Holiday Homes & Property Management',
+  description: 'Premium holiday homes with indoor heated pools, games rooms and exceptional facilities — plus hands-off short-let management for property owners.',
   generator: 'v0.app',
+  keywords: ['luxury holiday homes', 'short-let management', 'serviced accommodation', 'property management', 'holiday lets', 'SNV Homes'],
+  openGraph: {
+    type: 'website',
+    locale: 'en_GB',
+    url: SITE_URL,
+    siteName: 'SNV Homes',
+    title: 'SNV Homes | Luxury Holiday Homes & Property Management',
+    description: 'Premium holiday homes with exceptional facilities — and hands-off short-let management for property owners.',
+    images: [{ url: '/images/hero-pool.jpeg', width: 1200, height: 630, alt: 'SNV Homes luxury holiday home with indoor pool' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'SNV Homes | Luxury Holiday Homes & Property Management',
+    description: 'Premium holiday homes with exceptional facilities — and hands-off short-let management for property owners.',
+    images: ['/images/hero-pool.jpeg'],
+  },
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
@@ -47,6 +67,23 @@ export const viewport: Viewport = {
   initialScale: 1,
 }
 
+// Sitewide structured data. TODO: confirm email/address with the real business details.
+const businessJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'LodgingBusiness',
+  '@id': `${SITE_URL}/#business`,
+  name: 'SNV Homes',
+  description: 'Luxury holiday homes and hands-off short-let property management.',
+  url: SITE_URL,
+  logo: `${SITE_URL}/images/snvlogo-removebg-preview.png`,
+  image: `${SITE_URL}/images/hero-pool.jpeg`,
+  telephone: '+447505731009',
+  email: 'hello@snvhomes.co.uk',
+  priceRange: '££££',
+  areaServed: ['Windsor', 'Hertfordshire', 'Suffolk'],
+  address: { '@type': 'PostalAddress', addressCountry: 'GB' },
+}
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -55,6 +92,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={`dark ${fontSans.variable} ${fontDisplay.variable}`}>
       <body className="font-sans antialiased bg-background text-foreground">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(businessJsonLd).replace(/</g, '\\u003c') }}
+        />
         <RegisterServiceWorker />
         {children}
         <Analytics />

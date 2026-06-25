@@ -4,8 +4,8 @@
   "description": "Experience luxury living with SNV Homes. Premium property rentals with indoor heated pools, professional games rooms, and stunning Suffolk countryside views.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#b8956a",
+  "background_color": "#1a1410",
+  "theme_color": "#1a1410",
   "orientation": "portrait-primary",
   "icons": [
     {

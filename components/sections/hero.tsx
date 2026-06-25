@@ -24,19 +24,22 @@ export function HeroSection() {
       <div className="absolute inset-0 bg-[radial-gradient(120%_80%_at_50%_40%,transparent,rgba(0,0,0,0.45))]" />
 
       {/* Content — lower-left */}
-      <div className="relative z-10 mx-auto flex min-h-[88vh] md:min-h-screen max-w-[1400px] flex-col justify-center px-6 pt-24 pb-32 lg:px-12">
+      <div className="hero-enter relative z-10 mx-auto flex min-h-[88vh] md:min-h-screen max-w-[1400px] flex-col justify-center px-6 pt-24 pb-32 lg:px-12">
         <p className="mb-5 text-xs font-semibold uppercase tracking-[0.22em] text-white/75">
           Luxury Holiday Homes
         </p>
-        <h1 className="max-w-3xl font-display font-semibold text-white text-[clamp(2.75rem,6vw+1rem,5.5rem)] leading-[1.04] tracking-[-0.02em]">
+        <h1
+          className="max-w-3xl font-display font-semibold text-white text-[clamp(2.75rem,6vw+1rem,5.5rem)] leading-[1.04] tracking-[-0.02em]"
+          style={{ animationDelay: "90ms" }}
+        >
           Relax, Unwind,
           <br />
           Make Memories
         </h1>
-        <p className="mt-6 max-w-md text-lg leading-relaxed text-white/80">
+        <p className="mt-6 max-w-md text-lg leading-relaxed text-white/80" style={{ animationDelay: "200ms" }}>
           Premium holiday homes with exceptional facilities for unforgettable getaways.
         </p>
-        <div className="mt-9 flex flex-wrap items-center gap-3">
+        <div className="mt-9 flex flex-wrap items-center gap-3" style={{ animationDelay: "320ms" }}>
           <Button
             asChild
             size="lg"

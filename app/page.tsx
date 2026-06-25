@@ -6,6 +6,7 @@ import { AmenitiesSection } from "@/components/sections/amenities";
 import { ExperienceSection } from "@/components/sections/experience";
 import { TestimonialsSection } from "@/components/sections/testimonials";
 import { CTASection } from "@/components/sections/cta";
+import { Reveal } from "@/components/reveal";
 
 export default function HomePage() {
   return (
@@ -14,10 +15,18 @@ export default function HomePage() {
       <main>
         <HeroSection />
         <FoundingPartnerSection />
-        <ExperienceSection />
-        <AmenitiesSection />
-        <TestimonialsSection />
-        <CTASection />
+        <Reveal>
+          <ExperienceSection />
+        </Reveal>
+        <Reveal>
+          <AmenitiesSection />
+        </Reveal>
+        <Reveal>
+          <TestimonialsSection />
+        </Reveal>
+        <Reveal>
+          <CTASection />
+        </Reveal>
       </main>
       <Footer />
     </>

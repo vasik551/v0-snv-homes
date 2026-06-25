@@ -3,11 +3,6 @@
 import { MapPin } from 'lucide-react';
 
 export function LocalAttractionsMap() {
-  const postcode = 'IP14 5XS';
-  
-  // Encode the search query for nearby restaurants and attractions
-  const mapEmbedUrl = `https://www.google.com/maps/embed/v1/search?key=AIzaSyBFw0Qbyq9zTFTd-tUqqo6YD6DJ&q=restaurants+attractions+near+${encodeURIComponent(postcode)}&zoom=12`;
-
   return (
     <div className="mb-16">
       <h3 className="font-display text-2xl font-medium text-foreground mb-4 text-center">

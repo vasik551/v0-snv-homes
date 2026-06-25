@@ -50,8 +50,31 @@ export default function VillasPage() {
     setIsBookingOpen(true);
   };
 
+  const villa = villas[0];
+  const villaJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "VacationRental",
+    name: villa.name,
+    description: villa.description,
+    image: `https://www.snvhomes.co.uk${villa.heroImage}`,
+    address: { "@type": "PostalAddress", addressRegion: "Suffolk", addressCountry: "GB" },
+    numberOfRooms: villa.bedrooms,
+    occupancy: { "@type": "QuantitativeValue", maxValue: villa.capacity.max },
+    amenityFeature: villa.features.map((f) => ({
+      "@type": "LocationFeatureSpecification",
+      name: f,
+      value: true,
+    })),
+    petsAllowed: false,
+    priceRange: "££££",
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(villaJsonLd).replace(/</g, "\\u003c") }}
+      />
       <Header />
       <main>
         {/* Page Hero */}
