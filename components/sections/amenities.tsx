@@ -94,11 +94,11 @@ export function AmenitiesSection() {
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <p className="text-sm tracking-[0.3em] uppercase text-primary mb-3">
+          <p className="text-sm tracking-[0.3em] uppercase text-gold mb-3">
              Breathtaking Amenities
           </p>
-          <h2 className="font-serif text-4xl md:text-5xl font-light text-foreground mb-6">
-            Unparalleled Comfort At An Affordable Price               
+          <h2 className="font-display text-4xl md:text-5xl font-medium text-foreground mb-6">
+            Unparalleled Comfort At An Affordable Price
           </h2>
           
         </div>
@@ -107,7 +107,7 @@ export function AmenitiesSection() {
         <div className="max-w-6xl mx-auto">
           <div className="relative group">
             {/* Main Image */}
-            <div className="relative aspect-[16/9] overflow-hidden rounded-lg shadow-2xl">
+            <div className="relative aspect-[16/9] overflow-hidden rounded-2xl border border-white/10">
               <Image
                 src={currentAmenity.image || "/placeholder.svg"}
                 alt={currentAmenity.title}
@@ -122,7 +122,7 @@ export function AmenitiesSection() {
               {/* Content Overlay */}
               <div className="absolute bottom-0 left-0 right-0 p-8 md:p-12 text-white">
                 <div className="max-w-3xl">
-                  <h3 className="font-serif text-3xl md:text-4xl font-light mb-4 text-balance">
+                  <h3 className="font-display text-3xl md:text-4xl font-medium mb-4 text-balance">
                     {currentAmenity.title}
                   </h3>
                   <p className="text-base md:text-lg text-white/90 leading-relaxed text-pretty">
@@ -137,7 +137,7 @@ export function AmenitiesSection() {
               variant="ghost"
               size="icon"
               onClick={goToPrevious}
-              className="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/90 hover:bg-white text-foreground shadow-lg opacity-0 group-hover:opacity-100 transition-opacity"
+              className="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-card/80 backdrop-blur border border-white/10 hover:bg-card text-foreground opacity-0 group-hover:opacity-100 transition-opacity"
               aria-label="Previous slide"
             >
               <ChevronLeft className="w-6 h-6" />
@@ -147,7 +147,7 @@ export function AmenitiesSection() {
               variant="ghost"
               size="icon"
               onClick={goToNext}
-              className="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/90 hover:bg-white text-foreground shadow-lg opacity-0 group-hover:opacity-100 transition-opacity"
+              className="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-card/80 backdrop-blur border border-white/10 hover:bg-card text-foreground opacity-0 group-hover:opacity-100 transition-opacity"
               aria-label="Next slide"
             >
               <ChevronRight className="w-6 h-6" />
@@ -162,8 +162,8 @@ export function AmenitiesSection() {
                 onClick={() => goToSlide(index)}
                 className={`transition-all duration-300 rounded-full ${
                   index === currentIndex
-                    ? "w-8 h-2 bg-primary"
-                    : "w-2 h-2 bg-border hover:bg-primary/50"
+                    ? "w-8 h-2 bg-gold"
+                    : "w-2 h-2 bg-border hover:bg-gold/50"
                 }`}
                 aria-label={`Go to slide ${index + 1}`}
               />

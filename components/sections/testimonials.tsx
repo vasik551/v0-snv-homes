@@ -27,10 +27,10 @@ export function TestimonialsSection() {
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <p className="text-sm tracking-[0.3em] uppercase text-primary mb-3">
+          <p className="text-sm tracking-[0.3em] uppercase text-gold mb-3">
             Guest Reviews
           </p>
-          <h2 className="font-serif text-4xl md:text-5xl font-light text-foreground mb-6">
+          <h2 className="font-display text-4xl md:text-5xl font-medium text-foreground mb-6">
             What Our Guests Say
           </h2>
           <p className="text-muted-foreground leading-relaxed">
@@ -43,28 +43,28 @@ export function TestimonialsSection() {
           {testimonials.map((testimonial) => (
             <div
               key={testimonial.name}
-              className="bg-card p-8 rounded-lg shadow-sm hover:shadow-md transition-shadow relative"
+              className="bg-card p-8 rounded-2xl border border-white/10 transition-colors hover:border-gold/30 relative"
             >
-              <Quote className="absolute top-6 right-6 w-10 h-10 text-primary/10" />
+              <Quote className="absolute top-6 right-6 w-10 h-10 text-gold/15" />
               
               {/* Rating */}
               <div className="flex gap-1 mb-4">
                 {Array.from({ length: testimonial.rating }).map((_, i) => (
                   <Star
                     key={i}
-                    className="w-4 h-4 fill-accent text-accent"
+                    className="w-4 h-4 fill-gold text-gold"
                   />
                 ))}
               </div>
 
               {/* Quote */}
-              <p className="text-foreground/80 leading-relaxed mb-6 italic">
+              <p className="text-muted-foreground leading-relaxed mb-6 italic">
                 "{testimonial.text}"
               </p>
 
               {/* Author */}
               <div>
-                <p className="font-serif text-lg font-medium text-foreground">
+                <p className="font-display text-lg font-medium text-foreground">
                   {testimonial.name}
                 </p>
                 

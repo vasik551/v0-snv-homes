@@ -17,7 +17,7 @@ export default function PrivacyPolicyPage() {
         <section className="relative h-[40vh] min-h-[300px] flex items-center justify-center bg-gradient-to-br from-[#1a1a1a] to-[#2d2d2d]">
           <div className="absolute inset-0 bg-[url('/images/amenities/outside.jpg')] bg-cover bg-center opacity-20" />
           <div className="relative z-10 text-center px-4">
-            <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-light text-white mb-4">
+            <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-medium text-white mb-4">
               Privacy Policy
             </h1>
             <p className="text-white/80 text-lg max-w-2xl mx-auto">
@@ -29,14 +29,14 @@ export default function PrivacyPolicyPage() {
         {/* Privacy Content */}
         <section className="py-20 bg-background">
           <div className="container mx-auto px-4 max-w-4xl">
-            <div className="prose prose-lg max-w-none">
+            <div className="prose prose-invert prose-lg max-w-none">
               <p className="text-muted-foreground mb-8">
                 Last updated: {new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}
               </p>
 
               <div className="space-y-8">
                 <div>
-                  <h2 className="font-serif text-2xl md:text-3xl font-light text-foreground mb-4">
+                  <h2 className="font-display text-2xl md:text-3xl font-medium text-foreground mb-4">
                     1. Information We Collect
                   </h2>
                   <p className="text-muted-foreground leading-relaxed mb-4">
@@ -44,19 +44,19 @@ export default function PrivacyPolicyPage() {
                   </p>
                   <ul className="space-y-2 text-muted-foreground mb-4">
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Make a booking or reservation</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Contact us via forms or email</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Subscribe to newsletters or updates</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Use any interactive features</span>
                     </li>
                   </ul>
@@ -65,26 +65,26 @@ export default function PrivacyPolicyPage() {
                   </p>
                   <ul className="space-y-2 text-muted-foreground">
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Contact details: Name, email address, phone number</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Booking details: Property booked, dates, payment information</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Technical data: IP address, browser type, device information, pages visited</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Cookies and similar technologies to personalize your experience and track usage</span>
                     </li>
                   </ul>
                 </div>
 
                 <div>
-                  <h2 className="font-serif text-2xl md:text-3xl font-light text-foreground mb-4">
+                  <h2 className="font-display text-2xl md:text-3xl font-medium text-foreground mb-4">
                     2. How We Use Your Information
                   </h2>
                   <p className="text-muted-foreground leading-relaxed mb-4">
@@ -92,27 +92,27 @@ export default function PrivacyPolicyPage() {
                   </p>
                   <ul className="space-y-2 text-muted-foreground mb-4">
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Provide and improve our services</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Process bookings and payments</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Communicate with you about your bookings or inquiries</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Send promotional or newsletter emails (if consented)</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Monitor and analyse usage to improve the Website</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Comply with legal obligations</span>
                     </li>
                   </ul>
@@ -122,7 +122,7 @@ export default function PrivacyPolicyPage() {
                 </div>
 
                 <div>
-                  <h2 className="font-serif text-2xl md:text-3xl font-light text-foreground mb-4">
+                  <h2 className="font-display text-2xl md:text-3xl font-medium text-foreground mb-4">
                     3. Third-Party Services
                   </h2>
                   <p className="text-muted-foreground leading-relaxed mb-4">
@@ -130,19 +130,19 @@ export default function PrivacyPolicyPage() {
                   </p>
                   <ul className="space-y-2 text-muted-foreground mb-4">
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Reservation platforms</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Payment processors</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Analytics providers</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Hosting and security partners</span>
                     </li>
                   </ul>
@@ -152,7 +152,7 @@ export default function PrivacyPolicyPage() {
                 </div>
 
                 <div>
-                  <h2 className="font-serif text-2xl md:text-3xl font-light text-foreground mb-4">
+                  <h2 className="font-display text-2xl md:text-3xl font-medium text-foreground mb-4">
                     4. Cookies & Tracking
                   </h2>
                   <p className="text-muted-foreground leading-relaxed mb-4">
@@ -160,15 +160,15 @@ export default function PrivacyPolicyPage() {
                   </p>
                   <ul className="space-y-2 text-muted-foreground mb-4">
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Recognize you as a returning visitor</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Improve user experience</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Analyse site performance and traffic patterns</span>
                     </li>
                   </ul>
@@ -178,7 +178,7 @@ export default function PrivacyPolicyPage() {
                 </div>
 
                 <div>
-                  <h2 className="font-serif text-2xl md:text-3xl font-light text-foreground mb-4">
+                  <h2 className="font-display text-2xl md:text-3xl font-medium text-foreground mb-4">
                     5. Data Security
                   </h2>
                   <p className="text-muted-foreground leading-relaxed">
@@ -187,7 +187,7 @@ export default function PrivacyPolicyPage() {
                 </div>
 
                 <div>
-                  <h2 className="font-serif text-2xl md:text-3xl font-light text-foreground mb-4">
+                  <h2 className="font-display text-2xl md:text-3xl font-medium text-foreground mb-4">
                     6. Retention of Data
                   </h2>
                   <p className="text-muted-foreground leading-relaxed">
@@ -196,7 +196,7 @@ export default function PrivacyPolicyPage() {
                 </div>
 
                 <div>
-                  <h2 className="font-serif text-2xl md:text-3xl font-light text-foreground mb-4">
+                  <h2 className="font-display text-2xl md:text-3xl font-medium text-foreground mb-4">
                     7. Your Rights
                   </h2>
                   <p className="text-muted-foreground leading-relaxed mb-4">
@@ -204,23 +204,23 @@ export default function PrivacyPolicyPage() {
                   </p>
                   <ul className="space-y-2 text-muted-foreground mb-4">
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Access the personal data we hold about you</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Request correction or deletion of your data</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Restrict or object to processing</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Withdraw consent where previously given</span>
                     </li>
                     <li className="flex items-start gap-3">
-                      <span className="text-[#b8956a] mt-1">•</span>
+                      <span className="text-gold mt-1">•</span>
                       <span>Request portability of your data</span>
                     </li>
                   </ul>
@@ -230,7 +230,7 @@ export default function PrivacyPolicyPage() {
                 </div>
 
                 <div>
-                  <h2 className="font-serif text-2xl md:text-3xl font-light text-foreground mb-4">
+                  <h2 className="font-display text-2xl md:text-3xl font-medium text-foreground mb-4">
                     8. Children's Privacy
                   </h2>
                   <p className="text-muted-foreground leading-relaxed">
@@ -239,7 +239,7 @@ export default function PrivacyPolicyPage() {
                 </div>
 
                 <div>
-                  <h2 className="font-serif text-2xl md:text-3xl font-light text-foreground mb-4">
+                  <h2 className="font-display text-2xl md:text-3xl font-medium text-foreground mb-4">
                     9. Changes to This Policy
                   </h2>
                   <p className="text-muted-foreground leading-relaxed">
@@ -248,7 +248,7 @@ export default function PrivacyPolicyPage() {
                 </div>
 
                 <div>
-                  <h2 className="font-serif text-2xl md:text-3xl font-light text-foreground mb-4">
+                  <h2 className="font-display text-2xl md:text-3xl font-medium text-foreground mb-4">
                     10. Contact Us
                   </h2>
                   <p className="text-muted-foreground leading-relaxed mb-4">

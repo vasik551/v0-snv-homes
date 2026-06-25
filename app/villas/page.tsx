@@ -64,13 +64,13 @@ export default function VillasPage() {
               className="object-cover"
               priority
             />
-            <div className="absolute inset-0 bg-black/50" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/30" />
           </div>
           <div className="relative z-10 text-center text-white px-4 -mt-24 md:mt-0">
-            <p className="text-sm tracking-[0.3em] uppercase text-white/70 mb-4">
+            <p className="text-sm tracking-[0.3em] uppercase text-gold mb-4">
               Our Luxury Accommodation
             </p>
-            <h1 className="font-serif text-5xl md:text-6xl font-light mb-2">
+            <h1 className="font-display text-5xl md:text-6xl font-medium mb-2">
               Clamp Farm Pool Barn
             </h1>
             <p className="text-lg text-white/80 max-w-2xl mx-auto">
@@ -88,20 +88,20 @@ export default function VillasPage() {
         <section className="pt-48 md:pt-32 pb-20 bg-background">
           <div className="container mx-auto px-4 max-w-6xl">
             {/* Key Stats */}
-            <div className="grid grid-cols-2 md:grid-cols-3 gap-6 mb-16 p-8 bg-secondary rounded-lg">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-6 mb-16 p-8 bg-card rounded-2xl border border-white/10">
               <div className="text-center">
-                <Users className="w-8 h-8 text-[#b8956a] mx-auto mb-2" />
-                <p className="font-serif text-2xl text-foreground">12 Guests</p>
+                <Users className="w-8 h-8 text-gold mx-auto mb-2" />
+                <p className="font-display text-2xl text-foreground">12 Guests</p>
                 <p className="text-sm text-muted-foreground">Maximum Capacity</p>
               </div>
               <div className="text-center">
-                <Bed className="w-8 h-8 text-[#b8956a] mx-auto mb-2" />
-                <p className="font-serif text-2xl text-foreground"> 6 Bedrooms</p>
+                <Bed className="w-8 h-8 text-gold mx-auto mb-2" />
+                <p className="font-display text-2xl text-foreground"> 6 Bedrooms</p>
                 <p className="text-sm text-muted-foreground">Spacious Accommodation</p>
               </div>
               <div className="text-center col-span-2 md:col-span-1">
-                <Gamepad2 className="w-8 h-8 text-[#b8956a] mx-auto mb-2" />
-                <p className="font-serif text-2xl text-foreground">Pool Table &amp; Mini Bar Darts</p>
+                <Gamepad2 className="w-8 h-8 text-gold mx-auto mb-2" />
+                <p className="font-display text-2xl text-foreground">Pool Table &amp; Mini Bar Darts</p>
                 <p className="text-sm text-muted-foreground">Modern Entertainment For The Whole Family</p>
               </div>
             </div>
@@ -111,7 +111,7 @@ export default function VillasPage() {
 
             {/* Description */}
             <div className="mb-16 text-center max-w-3xl mx-auto">
-              <h2 className="font-serif text-3xl font-light text-foreground mb-6">
+              <h2 className="font-display text-3xl font-medium text-foreground mb-6">
                 About Clamp Farm Pool Barn
               </h2>
               <p className="text-muted-foreground leading-relaxed text-lg mb-4">
@@ -124,7 +124,7 @@ export default function VillasPage() {
 
             {/* Standout Features */}
             <div className="mb-16">
-              <h3 className="font-serif text-2xl font-light text-foreground mb-8 text-center">
+              <h3 className="font-display text-2xl font-medium text-foreground mb-8 text-center">
                 Standout Features
               </h3>
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -136,9 +136,9 @@ export default function VillasPage() {
                   { title: "Private Gardens", description: "Expansive outdoor space for all" },
                   { title: "Country Kitchen", description: "Fully equipped for group dining" },
                 ].map((feature) => (
-                  <div key={feature.title} className="bg-card p-6 rounded-lg border border-border">
+                  <div key={feature.title} className="bg-card p-6 rounded-2xl border border-white/10">
                     <div className="flex items-start gap-3">
-                      <Star className="w-5 h-5 text-[#b8956a] flex-shrink-0 mt-1" />
+                      <Star className="w-5 h-5 text-gold flex-shrink-0 mt-1" />
                       <div>
                         <h4 className="font-medium text-foreground mb-1">{feature.title}</h4>
                         <p className="text-sm text-muted-foreground">{feature.description}</p>
@@ -153,17 +153,17 @@ export default function VillasPage() {
             <LocalAttractionsMap />
 
             {/* CTA */}
-            <div className="text-center bg-[#b8956a] text-white p-12 rounded-lg">
-              <h3 className="font-serif text-3xl font-light mb-4">
+            <div className="text-center bg-card text-foreground p-12 rounded-2xl border border-white/10">
+              <h3 className="font-display text-3xl font-medium mb-4">
                 Ready to Book Your Stay?
               </h3>
-              <p className="text-white/90 mb-8 max-w-2xl mx-auto">
+              <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
                 Contact us today to check availability and make Clamp Farm Pool Barn your next unforgettable getaway.
               </p>
               <Button
                 onClick={() => setIsBookingOpen(true)}
                 size="lg"
-                className="bg-white text-[#b8956a] hover:bg-white/90"
+                className="rounded-full px-7"
               >
                 Get In Touch
               </Button>

@@ -23,12 +23,12 @@ interface BookingModalProps {
 export function BookingModal({ open, onOpenChange, initialData, pricing }: BookingModalProps) {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="sm:max-w-[700px] max-h-[90vh] overflow-y-auto bg-black border-4 border-[#b8956a]">
+      <DialogContent className="sm:max-w-[700px] max-h-[90vh] overflow-y-auto bg-card border border-gold/40">
         <DialogHeader>
-          <DialogTitle className="font-serif text-3xl font-light text-[#b8956a]">
+          <DialogTitle className="font-display text-3xl font-medium text-foreground">
             Book Your Stay
           </DialogTitle>
-          <DialogDescription className="text-white/80">
+          <DialogDescription className="text-muted-foreground">
             Fill out the form below and we&apos;ll get back to you within 24
             hours.
           </DialogDescription>

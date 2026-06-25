@@ -1,6 +1,7 @@
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { HeroSection } from "@/components/sections/hero";
+import { FoundingPartnerSection } from "@/components/sections/founding-partner";
 import { AmenitiesSection } from "@/components/sections/amenities";
 import { ExperienceSection } from "@/components/sections/experience";
 import { TestimonialsSection } from "@/components/sections/testimonials";
@@ -12,6 +13,7 @@ export default function HomePage() {
       <Header />
       <main>
         <HeroSection />
+        <FoundingPartnerSection />
         <ExperienceSection />
         <AmenitiesSection />
         <TestimonialsSection />

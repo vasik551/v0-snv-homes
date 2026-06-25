@@ -2,7 +2,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { MapPin, Phone, Mail, Instagram } from "lucide-react";
 import { TbBrandTiktok } from "react-icons/tb";
-import { Facebook } from "react-icons/fa"; // Import Facebook icon
 
 export function Footer() {
   return (

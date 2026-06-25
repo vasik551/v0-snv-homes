@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { GlassPanel } from "@/components/ui/glass-panel";
 import {
   CheckCircle,
   ChevronRight,
@@ -134,16 +135,16 @@ export default function FreeEvaluationPage() {
               className="object-cover"
               priority
             />
-            <div className="absolute inset-0 bg-black/65" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/30" />
           </div>
 
           <div className="relative z-10 w-full max-w-7xl mx-auto px-4 py-16 grid lg:grid-cols-2 gap-10 items-center">
             {/* Left */}
             <div>
-              <p className="text-sm tracking-[0.3em] uppercase text-[#b8956a] mb-4">
+              <p className="text-sm tracking-[0.3em] uppercase text-gold mb-4">
                 SNV Homes | Luxury Property Management &amp; Staging
               </p>
-              <h1 className="font-serif text-3xl md:text-4xl lg:text-5xl font-light text-white mb-5 text-balance">
+              <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-medium text-white mb-5 text-balance">
                 Luxury Property Management across The UK
               </h1>
               <p className="text-white/70 text-base md:text-lg mb-7 leading-relaxed">
@@ -156,7 +157,7 @@ export default function FreeEvaluationPage() {
                   "Professional Staging Plan & Photography Included",
                 ].map((item) => (
                   <div key={item} className="flex items-center gap-3">
-                    <CheckCircle className="w-5 h-5 text-[#b8956a] shrink-0" />
+                    <CheckCircle className="w-5 h-5 text-gold shrink-0" />
                     <span className="text-white/80">{item}</span>
                   </div>
                 ))}
@@ -173,29 +174,29 @@ export default function FreeEvaluationPage() {
             </div>
 
             {/* Right — Form card */}
-            <div id="evaluation-form" className="bg-white rounded-2xl shadow-2xl p-5 sm:p-8">
+            <GlassPanel id="evaluation-form" className="rounded-2xl p-5 sm:p-8">
               {isSubmitted ? (
                 <div className="text-center py-8">
-                  <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-[#b8956a] flex items-center justify-center">
-                    <CheckCircle className="w-8 h-8 text-white" />
+                  <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gold/10 flex items-center justify-center">
+                    <CheckCircle className="w-8 h-8 text-gold" />
                   </div>
-                  <h3 className="font-serif text-2xl text-[#2a2520] mb-2">Request Sent!</h3>
-                  <p className="text-gray-500 mb-6">
+                  <h3 className="font-display text-2xl text-foreground mb-2">Request Sent!</h3>
+                  <p className="text-muted-foreground mb-6">
                     We will be in touch within 24 hours to arrange your free evaluation call.
                   </p>
                   <Button
                     onClick={() => { setIsSubmitted(false); setStep(1); }}
-                    className="bg-[#b8956a] hover:bg-[#a07d54] text-white"
+                    className="rounded-full px-7"
                   >
                     Submit Another Request
                   </Button>
                 </div>
               ) : (
                 <>
-                  <h2 className="font-serif text-xl sm:text-2xl text-[#2a2520] mb-1">
+                  <h2 className="font-display text-xl sm:text-2xl text-foreground mb-1">
                     Get Your Free Property Evaluation
                   </h2>
-                  <p className="text-gray-500 text-sm mb-5">
+                  <p className="text-muted-foreground text-sm mb-5">
                     No obligation — we will get back to you within 24 hours.
                   </p>
 
@@ -206,20 +207,20 @@ export default function FreeEvaluationPage() {
                         <div
                           className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-semibold border-2 transition-colors ${
                             step >= s
-                              ? "bg-[#b8956a] border-[#b8956a] text-white"
-                              : "border-gray-200 text-gray-400"
+                              ? "bg-gold border-gold text-background"
+                              : "border-white/10 text-muted-foreground"
                           }`}
                         >
                           {s}
                         </div>
                         {s < 2 && (
                           <div
-                            className={`h-0.5 w-16 sm:w-24 ${step > s ? "bg-[#b8956a]" : "bg-gray-200"}`}
+                            className={`h-0.5 w-16 sm:w-24 ${step > s ? "bg-gold" : "bg-white/10"}`}
                           />
                         )}
                       </div>
                     ))}
-                    <span className="ml-2 text-xs text-gray-400">Step {step} of 2</span>
+                    <span className="ml-2 text-xs text-muted-foreground">Step {step} of 2</span>
                   </div>
 
                   <form onSubmit={handleSubmit}>
@@ -227,7 +228,7 @@ export default function FreeEvaluationPage() {
                       <div className="space-y-4">
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                           <div className="space-y-1.5">
-                            <Label htmlFor="firstName" className="text-[#2a2520] text-sm">
+                            <Label htmlFor="firstName" className="text-foreground text-sm">
                               First Name *
                             </Label>
                             <Input
@@ -236,11 +237,11 @@ export default function FreeEvaluationPage() {
                               value={formData.firstName}
                               onChange={handleChange}
                               placeholder="John"
-                              className="border-gray-200 focus:border-[#b8956a]"
+                              className="bg-input border-white/10 text-foreground focus:border-gold"
                             />
                           </div>
                           <div className="space-y-1.5">
-                            <Label htmlFor="lastName" className="text-[#2a2520] text-sm">
+                            <Label htmlFor="lastName" className="text-foreground text-sm">
                               Last Name *
                             </Label>
                             <Input
@@ -249,12 +250,12 @@ export default function FreeEvaluationPage() {
                               value={formData.lastName}
                               onChange={handleChange}
                               placeholder="Doe"
-                              className="border-gray-200 focus:border-[#b8956a]"
+                              className="bg-input border-white/10 text-foreground focus:border-gold"
                             />
                           </div>
                         </div>
                         <div className="space-y-1.5">
-                          <Label htmlFor="email" className="text-[#2a2520] text-sm">
+                          <Label htmlFor="email" className="text-foreground text-sm">
                             Email *
                           </Label>
                           <Input
@@ -264,11 +265,11 @@ export default function FreeEvaluationPage() {
                             value={formData.email}
                             onChange={handleChange}
                             placeholder="john@example.com"
-                            className="border-gray-200 focus:border-[#b8956a]"
+                            className="bg-input border-white/10 text-foreground focus:border-gold"
                           />
                         </div>
                         <div className="space-y-1.5">
-                          <Label htmlFor="phone" className="text-[#2a2520] text-sm">
+                          <Label htmlFor="phone" className="text-foreground text-sm">
                             Phone Number *
                           </Label>
                           <Input
@@ -278,7 +279,7 @@ export default function FreeEvaluationPage() {
                             value={formData.phone}
                             onChange={handleChange}
                             placeholder="+44 7700 000000"
-                            className="border-gray-200 focus:border-[#b8956a]"
+                            className="bg-input border-white/10 text-foreground focus:border-gold"
                           />
                         </div>
                         <Button
@@ -288,7 +289,7 @@ export default function FreeEvaluationPage() {
                               setStep(2);
                             }
                           }}
-                          className="w-full bg-[#b8956a] hover:bg-[#a07d54] text-white font-semibold mt-2"
+                          className="w-full rounded-full font-semibold mt-2"
                         >
                           Next <ChevronRight className="w-4 h-4 ml-1" />
                         </Button>
@@ -298,7 +299,7 @@ export default function FreeEvaluationPage() {
                     {step === 2 && (
                       <div className="space-y-4">
                         <div className="space-y-1.5">
-                          <Label htmlFor="propertyAddress" className="text-[#2a2520] text-sm">
+                          <Label htmlFor="propertyAddress" className="text-foreground text-sm">
                             Property Address *
                           </Label>
                           <Input
@@ -307,11 +308,11 @@ export default function FreeEvaluationPage() {
                             value={formData.propertyAddress}
                             onChange={handleChange}
                             placeholder="123 Example Street, Town, Postcode"
-                            className="border-gray-200 focus:border-[#b8956a]"
+                            className="bg-input border-white/10 text-foreground focus:border-gold"
                           />
                         </div>
                         <div className="space-y-1.5">
-                          <Label htmlFor="propertyType" className="text-[#2a2520] text-sm">
+                          <Label htmlFor="propertyType" className="text-foreground text-sm">
                             Property Type
                           </Label>
                           <Input
@@ -319,11 +320,11 @@ export default function FreeEvaluationPage() {
                             value={formData.propertyType}
                             onChange={handleChange}
                             placeholder="e.g. Detached house, Barn, Cottage..."
-                            className="border-gray-200 focus:border-[#b8956a]"
+                            className="bg-input border-white/10 text-foreground focus:border-gold"
                           />
                         </div>
                         <div className="space-y-1.5">
-                          <Label htmlFor="message" className="text-[#2a2520] text-sm">
+                          <Label htmlFor="message" className="text-foreground text-sm">
                             Anything else we should know?
                           </Label>
                           <Textarea
@@ -332,7 +333,7 @@ export default function FreeEvaluationPage() {
                             value={formData.message}
                             onChange={handleChange}
                             placeholder="Tell us about your property or any questions you have..."
-                            className="border-gray-200 focus:border-[#b8956a]"
+                            className="bg-input border-white/10 text-foreground focus:border-gold"
                           />
                         </div>
                         <div className="flex gap-3 mt-2">
@@ -340,13 +341,13 @@ export default function FreeEvaluationPage() {
                             type="button"
                             variant="outline"
                             onClick={() => setStep(1)}
-                            className="flex-1 border-[#b8956a] text-[#b8956a] hover:bg-[#b8956a]/5"
+                            className="flex-1 rounded-full"
                           >
                             Back
                           </Button>
                           <Button
                             type="submit"
-                            className="flex-1 bg-[#b8956a] hover:bg-[#a07d54] text-white font-semibold"
+                            className="flex-1 rounded-full font-semibold"
                           >
                             Request Free Call
                           </Button>
@@ -356,7 +357,7 @@ export default function FreeEvaluationPage() {
                   </form>
                 </>
               )}
-            </div>
+            </GlassPanel>
           </div>
         </section>
 
@@ -373,10 +374,10 @@ export default function FreeEvaluationPage() {
             </div>
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <div className="h-px w-8 bg-[#b8956a]" />
-                <span className="text-[#b8956a] text-sm tracking-widest uppercase">SNV Homes</span>
+                <div className="h-px w-8 bg-gold" />
+                <span className="text-gold text-sm tracking-widest uppercase">SNV Homes</span>
               </div>
-              <h2 className="font-serif text-3xl md:text-4xl font-light text-foreground mb-6 text-balance">
+              <h2 className="font-display text-3xl md:text-4xl font-medium text-foreground mb-6 text-balance">
                 What Is Luxury Property Management?
               </h2>
               <p className="text-muted-foreground leading-relaxed mb-5">
@@ -389,7 +390,7 @@ export default function FreeEvaluationPage() {
                 while maximising your rental income. Our hands-on, family run approach means your property is
                 always in safe, professional hands, so you can enjoy the rewards without the day to day hassle.
               </p>
-              <Button asChild className="bg-[#b8956a] hover:bg-[#a07d54] text-white font-semibold px-8">
+              <Button asChild className="rounded-full font-semibold px-7">
                 <Link href="/management-services">
                   Explore Management Services <ChevronRight className="w-4 h-4 ml-1" />
                 </Link>
@@ -399,33 +400,33 @@ export default function FreeEvaluationPage() {
         </section>
 
         {/* Benefits checklist + CTA */}
-        <section className="py-16 md:py-20 bg-[#f8f5f0]">
+        <section className="py-16 md:py-20 bg-background border-y border-white/10">
           <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
             <div>
-              <div className="h-px w-12 bg-[#b8956a] mb-6" />
-              <h2 className="font-serif text-3xl md:text-4xl font-light text-[#2a2520] mb-6 text-balance">
+              <div className="h-px w-12 bg-gold mb-6" />
+              <h2 className="font-display text-3xl md:text-4xl font-medium text-foreground mb-6 text-balance">
                 Everything Included. Nothing To Worry About.
               </h2>
-              <p className="text-gray-600 mb-8 leading-relaxed">
+              <p className="text-muted-foreground mb-8 leading-relaxed">
                 Our fully managed service covers every aspect of running your short term rental, giving you
                 complete peace of mind.
               </p>
               <Button
                 size="lg"
-                className="bg-[#2a2520] hover:bg-[#b8956a] text-white font-semibold uppercase tracking-wider px-8"
+                className="rounded-full font-semibold uppercase tracking-wider px-8"
                 onClick={scrollToForm}
               >
                 Book Your Free Evaluation
               </Button>
             </div>
-            <div className="bg-white rounded-2xl border border-[#b8956a]/20 shadow-lg p-8">
+            <div className="bg-card rounded-2xl border border-white/10 p-8">
               <ul className="space-y-4">
                 {managementBenefits.map((benefit) => (
                   <li key={benefit} className="flex items-start gap-3">
-                    <div className="w-5 h-5 rounded-full border-2 border-[#b8956a] flex items-center justify-center shrink-0 mt-0.5">
-                      <CheckCircle className="w-3 h-3 text-[#b8956a]" />
+                    <div className="w-5 h-5 rounded-full border-2 border-gold flex items-center justify-center shrink-0 mt-0.5">
+                      <CheckCircle className="w-3 h-3 text-gold" />
                     </div>
-                    <span className="text-[#2a2520] leading-relaxed">{benefit}</span>
+                    <span className="text-foreground leading-relaxed">{benefit}</span>
                   </li>
                 ))}
               </ul>
@@ -438,11 +439,11 @@ export default function FreeEvaluationPage() {
           <div className="max-w-7xl mx-auto px-4">
             <div className="text-center mb-10 md:mb-14">
               <div className="flex items-center justify-center gap-3 mb-3">
-                <div className="h-px w-8 bg-[#b8956a]" />
-                <span className="text-[#b8956a] text-sm tracking-widest uppercase">Our Services</span>
-                <div className="h-px w-8 bg-[#b8956a]" />
+                <div className="h-px w-8 bg-gold" />
+                <span className="text-gold text-sm tracking-widest uppercase">Our Services</span>
+                <div className="h-px w-8 bg-gold" />
               </div>
-              <h2 className="font-serif text-3xl md:text-4xl font-light text-foreground">
+              <h2 className="font-display text-3xl md:text-4xl font-medium text-foreground">
                 How We Manage Your Property
               </h2>
             </div>
@@ -450,15 +451,15 @@ export default function FreeEvaluationPage() {
               {serviceCards.map(({ number, icon: Icon, title, desc }) => (
                 <div
                   key={title}
-                  className="bg-[#f8f5f0] rounded-2xl p-8 border border-[#b8956a]/10 hover:border-[#b8956a]/40 transition-colors"
+                  className="bg-card rounded-2xl p-8 border border-white/10 hover:border-gold/40 transition-colors"
                 >
                   <div className="flex items-center gap-3 mb-4">
-                    <span className="font-serif text-3xl text-[#b8956a]/30 font-bold">{number}</span>
-                    <div className="w-10 h-10 rounded-full bg-[#b8956a]/10 flex items-center justify-center">
-                      <Icon className="w-5 h-5 text-[#b8956a]" />
+                    <span className="font-display text-3xl text-gold/30 font-bold">{number}</span>
+                    <div className="w-10 h-10 rounded-full bg-gold/10 flex items-center justify-center">
+                      <Icon className="w-5 h-5 text-gold" />
                     </div>
                   </div>
-                  <h3 className="font-serif text-xl text-[#2a2520] mb-3">{title}</h3>
+                  <h3 className="font-display text-xl text-foreground mb-3">{title}</h3>
                   <p className="text-muted-foreground text-sm leading-relaxed">{desc}</p>
                 </div>
               ))}
@@ -467,10 +468,10 @@ export default function FreeEvaluationPage() {
         </section>
 
         {/* FAQs */}
-        <section className="py-16 md:py-20 bg-[#f8f5f0]">
+        <section className="py-16 md:py-20 bg-card border-y border-white/10">
           <div className="max-w-7xl mx-auto px-4">
             <div className="text-center mb-10 md:mb-14">
-              <h2 className="font-serif text-3xl md:text-4xl font-light text-[#2a2520]">
+              <h2 className="font-display text-3xl md:text-4xl font-medium text-foreground">
                 Questions Property Owners Ask Us
               </h2>
             </div>
@@ -478,10 +479,10 @@ export default function FreeEvaluationPage() {
               {faqs.map(({ q, a }) => (
                 <div key={q} className="grid lg:grid-cols-2 gap-5 lg:gap-8 items-start">
                   <div>
-                    <div className="h-px w-10 bg-[#b8956a] mb-4" />
-                    <h3 className="font-serif text-2xl text-[#2a2520]">{q}</h3>
+                    <div className="h-px w-10 bg-gold mb-4" />
+                    <h3 className="font-display text-2xl text-foreground">{q}</h3>
                   </div>
-                  <div className="bg-white rounded-xl border border-[#b8956a]/20 p-7 shadow-sm">
+                  <div className="bg-background rounded-xl border border-white/10 p-7">
                     <p className="text-muted-foreground leading-relaxed">{a}</p>
                   </div>
                 </div>
@@ -491,24 +492,24 @@ export default function FreeEvaluationPage() {
         </section>
 
         {/* Staging CTA */}
-        <section className="py-16 md:py-20 bg-[#2a2520]">
+        <section className="py-16 md:py-20 bg-card border-y border-white/10">
           <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <div className="h-px w-8 bg-[#b8956a]" />
-                <span className="text-[#b8956a] text-sm tracking-widest uppercase">Staging Services</span>
+                <div className="h-px w-8 bg-gold" />
+                <span className="text-gold text-sm tracking-widest uppercase">Staging Services</span>
               </div>
-              <h2 className="font-serif text-3xl md:text-4xl font-light text-white mb-6 text-balance">
+              <h2 className="font-display text-3xl md:text-4xl font-medium text-foreground mb-6 text-balance">
                 Transform Your Property Into a High Performing Rental
               </h2>
-              <p className="text-white/70 leading-relaxed mb-8">
+              <p className="text-muted-foreground leading-relaxed mb-8">
                 If your property needs a refresh before listing, our professional staging service transforms
                 spaces into stylish, guest-ready short term rentals in an affordable and hassle-free way. We
                 handle furniture sourcing, interior styling, and photography to ensure your property stands out
                 and commands premium rates.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Button asChild size="lg" className="bg-[#b8956a] hover:bg-[#a07d54] text-white font-semibold px-8">
+                <Button asChild size="lg" className="rounded-full font-semibold px-8">
                   <Link href="/staging-services">
                     Explore Staging Services <ChevronRight className="w-4 h-4 ml-1" />
                   </Link>
@@ -517,7 +518,7 @@ export default function FreeEvaluationPage() {
                   asChild
                   size="lg"
                   variant="outline"
-                  className="border-[#b8956a] text-[#b8956a] hover:bg-[#b8956a]/10 px-8"
+                  className="rounded-full px-8"
                 >
                   <Link href="/management-services">Management Services</Link>
                 </Button>
@@ -533,7 +534,7 @@ export default function FreeEvaluationPage() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
               <div className="absolute bottom-6 left-6 right-6">
                 <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-5 py-4 flex items-center gap-4">
-                  <TrendingUp className="w-6 h-6 text-[#b8956a] shrink-0" />
+                  <TrendingUp className="w-6 h-6 text-gold shrink-0" />
                   <div>
                     <p className="text-white font-semibold text-sm">Higher nightly rates</p>
                     <p className="text-white/60 text-xs">
@@ -551,11 +552,11 @@ export default function FreeEvaluationPage() {
           <div className="max-w-7xl mx-auto px-4">
             <div className="text-center mb-10 md:mb-14">
               <div className="flex items-center justify-center gap-3 mb-3">
-                <div className="h-px w-8 bg-[#b8956a]" />
-                <span className="text-[#b8956a] text-sm tracking-widest uppercase">Testimonials</span>
-                <div className="h-px w-8 bg-[#b8956a]" />
+                <div className="h-px w-8 bg-gold" />
+                <span className="text-gold text-sm tracking-widest uppercase">Testimonials</span>
+                <div className="h-px w-8 bg-gold" />
               </div>
-              <h2 className="font-serif text-3xl md:text-4xl font-light text-foreground mb-4">
+              <h2 className="font-display text-3xl md:text-4xl font-medium text-foreground mb-4">
                 Hear From Our Property Owners
               </h2>
               <p className="text-muted-foreground max-w-xl mx-auto">
@@ -567,22 +568,22 @@ export default function FreeEvaluationPage() {
               {testimonials.map(({ name, role, text, stars }) => (
                 <div
                   key={name}
-                  className="bg-[#f8f5f0] border border-[#b8956a]/20 rounded-2xl p-8 md:p-10"
+                  className="bg-card border border-white/10 rounded-2xl p-8 md:p-10"
                 >
                   <div className="flex gap-1.5 mb-5">
                     {[...Array(stars)].map((_, i) => (
-                      <Star key={i} className="w-5 h-5 fill-[#b8956a] text-[#b8956a]" />
+                      <Star key={i} className="w-5 h-5 fill-gold text-gold" />
                     ))}
                   </div>
-                  <p className="text-[#2a2520] text-base md:text-lg leading-relaxed mb-8 italic">
+                  <p className="text-foreground text-base md:text-lg leading-relaxed mb-8 italic">
                     &ldquo;{text}&rdquo;
                   </p>
                   <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-full bg-[#b8956a] flex items-center justify-center shrink-0">
-                      <Home className="w-5 h-5 text-white" />
+                    <div className="w-10 h-10 rounded-full bg-gold/10 flex items-center justify-center shrink-0">
+                      <Home className="w-5 h-5 text-gold" />
                     </div>
                     <div>
-                      <p className="font-semibold text-[#2a2520]">{name}</p>
+                      <p className="font-semibold text-foreground">{name}</p>
                       <p className="text-muted-foreground text-sm">{role}</p>
                     </div>
                   </div>
@@ -593,20 +594,20 @@ export default function FreeEvaluationPage() {
         </section>
 
         {/* Final CTA */}
-        <section className="py-16 md:py-20 bg-[#b8956a]">
+        <section className="py-16 md:py-20 bg-card border-y border-white/10">
           <div className="max-w-4xl mx-auto px-4 text-center">
-            <Shield className="w-12 h-12 text-white/80 mx-auto mb-6" />
-            <h2 className="font-serif text-3xl md:text-4xl font-light text-white mb-4 text-balance">
+            <Shield className="w-12 h-12 text-gold mx-auto mb-6" />
+            <h2 className="font-display text-3xl md:text-4xl font-medium text-foreground mb-4 text-balance">
               Ready to Unlock Your Property&apos;s Potential?
             </h2>
-            <p className="text-white/80 text-lg mb-10 leading-relaxed max-w-2xl mx-auto">
+            <p className="text-muted-foreground text-lg mb-10 leading-relaxed max-w-2xl mx-auto">
               Book your free, no-obligation evaluation call today. Our team will walk you through exactly how
               much your property could earn and how we can make it happen.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button
                 size="lg"
-                className="bg-white text-[#2a2520] hover:bg-white/90 font-semibold px-10 uppercase tracking-wider"
+                className="rounded-full font-semibold px-10 uppercase tracking-wider"
                 onClick={scrollToForm}
               >
                 Get My Free Evaluation

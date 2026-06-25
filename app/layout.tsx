@@ -1,19 +1,9 @@
 import React from "react"
 import type { Metadata, Viewport } from 'next'
-import { Cormorant_Garamond, Inter } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { RegisterServiceWorker } from './register-sw'
+import { fontDisplay, fontSans } from './fonts'
 import './globals.css'
-
-const cormorant = Cormorant_Garamond({ 
-  subsets: ["latin"],
-  weight: ['300', '400', '500', '600', '700'],
-  variable: '--font-serif'
-});
-const inter = Inter({ 
-  subsets: ["latin"],
-  variable: '--font-sans'
-});
 
 export const metadata: Metadata = {
   title: 'SNV Homes | Luxury Property Rentals',
@@ -52,11 +42,9 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: '#b8956a',
+  themeColor: '#1a1410',
   width: 'device-width',
   initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
 }
 
 export default function RootLayout({
@@ -65,8 +53,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
-      <body className={`${cormorant.variable} ${inter.variable} font-sans antialiased`}>
+    <html lang="en" className={`dark ${fontSans.variable} ${fontDisplay.variable}`}>
+      <body className="font-sans antialiased bg-background text-foreground">
         <RegisterServiceWorker />
         {children}
         <Analytics />
