@@ -1,7 +1,6 @@
 import type { MetadataRoute } from "next"
 
-// TODO: replace with the real production domain once live.
-const SITE_URL = "https://www.snvhomes.co.uk"
+const SITE_URL = "https://snvhomes.com"
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [

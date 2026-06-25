@@ -5,8 +5,7 @@ import { RegisterServiceWorker } from './register-sw'
 import { fontDisplay, fontSans } from './fonts'
 import './globals.css'
 
-// TODO: replace with the real production domain once live.
-const SITE_URL = 'https://www.snvhomes.co.uk'
+const SITE_URL = 'https://snvhomes.com'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -67,21 +66,33 @@ export const viewport: Viewport = {
   initialScale: 1,
 }
 
-// Sitewide structured data. TODO: confirm email/address with the real business details.
+// Sitewide structured data for SNV Homes Ltd (Companies House #16290515).
 const businessJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'LodgingBusiness',
   '@id': `${SITE_URL}/#business`,
   name: 'SNV Homes',
+  legalName: 'SNV Homes Ltd',
   description: 'Luxury holiday homes and hands-off short-let property management.',
   url: SITE_URL,
   logo: `${SITE_URL}/images/snvlogo-removebg-preview.png`,
   image: `${SITE_URL}/images/hero-pool.jpeg`,
-  telephone: '+447505731009',
-  email: 'hello@snvhomes.co.uk',
+  telephone: '+441494341443',
+  email: 'spencer@snvhomes.com',
   priceRange: '££££',
-  areaServed: ['Windsor', 'Hertfordshire', 'Suffolk'],
-  address: { '@type': 'PostalAddress', addressCountry: 'GB' },
+  areaServed: ['Windsor', 'Hertfordshire', 'Buckinghamshire', 'Thames Valley'],
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '20 Wenlock Road',
+    addressLocality: 'London',
+    postalCode: 'N1 7GU',
+    addressCountry: 'GB',
+  },
+  identifier: {
+    '@type': 'PropertyValue',
+    name: 'Companies House',
+    value: '16290515',
+  },
 }
 
 export default function RootLayout({

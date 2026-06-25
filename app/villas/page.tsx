@@ -56,7 +56,7 @@ export default function VillasPage() {
     "@type": "VacationRental",
     name: villa.name,
     description: villa.description,
-    image: `https://www.snvhomes.co.uk${villa.heroImage}`,
+    image: `https://snvhomes.com${villa.heroImage}`,
     address: { "@type": "PostalAddress", addressRegion: "Suffolk", addressCountry: "GB" },
     numberOfRooms: villa.bedrooms,
     occupancy: { "@type": "QuantitativeValue", maxValue: villa.capacity.max },
