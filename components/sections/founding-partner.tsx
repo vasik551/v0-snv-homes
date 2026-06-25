@@ -56,7 +56,7 @@ export function FoundingPartnerSection() {
                   size="lg"
                   className="h-12 rounded-full px-7 text-[15px] font-medium"
                 >
-                  <Link href="/free-evaluation">Tailored Property Projection Calculator</Link>
+                  <Link href="/projection-calculator">Tailored Property Projection Calculator</Link>
                 </Button>
                 <p className="mt-3 text-sm text-muted-foreground">No obligation. Just potential.</p>
               </div>
