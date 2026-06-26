@@ -40,6 +40,7 @@ export function ExperienceSection() {
                 src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/11431833-y6qyulWUI1fYXcirwE1AGuUqk0uOa0.jpg"
                 alt="Luxury Sauna & Spa"
                 fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
               />
             </div>
@@ -49,6 +50,7 @@ export function ExperienceSection() {
                   src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-02-06%20at%2011.20.05%20PM-Z8HV41rYLd7CQLWbbnVHozSEVc1Imd.jpeg"
                   alt="Mini Bar & Dartboard"
                   fill
+                  sizes="(max-width: 1024px) 50vw, 25vw"
                   className="object-cover"
                 />
               </div>
@@ -57,6 +59,7 @@ export function ExperienceSection() {
                   src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/gamesroom-0LH19cRMM9eNEm2ynzqOoMkJsE018R.jpeg"
                   alt="Professional Pool Table"
                   fill
+                  sizes="(max-width: 1024px) 50vw, 25vw"
                   className="object-cover"
                 />
               </div>
