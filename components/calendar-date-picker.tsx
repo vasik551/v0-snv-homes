@@ -72,12 +72,12 @@ export function CalendarDatePicker({
           {value ? format(new Date(value), "PPP") : <span>{placeholder}</span>}
         </Button>
       </PopoverTrigger>
-      <PopoverContent className="w-auto p-0 bg-white" align="start">
+      <PopoverContent className="w-auto p-0 bg-popover text-popover-foreground border border-white/10" align="start">
         <style>{`
           .unavailable-date {
             position: relative;
-            color: #999 !important;
-            opacity: 0.5;
+            color: var(--muted-foreground) !important;
+            opacity: 0.4;
           }
           .unavailable-date::after {
             content: '';
@@ -86,12 +86,18 @@ export function CalendarDatePicker({
             right: 10%;
             top: 50%;
             height: 2px;
-            background-color: #b8956a;
+            background-color: var(--gold);
             transform: translateY(-50%);
           }
           .unavailable-date:hover {
             background-color: transparent !important;
             cursor: not-allowed;
+          }
+          [data-selected-single="true"],
+          [data-range-start="true"],
+          [data-range-end="true"] {
+            background-color: var(--gold) !important;
+            color: var(--background) !important;
           }
         `}</style>
         <Calendar

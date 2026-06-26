@@ -63,7 +63,7 @@ export function VillaGallery() {
   return (
     <>
       <div className="mb-16">
-        <h3 className="font-serif text-2xl font-light text-foreground mb-8 text-center">
+        <h3 className="font-display text-2xl font-medium text-foreground mb-8 text-center">
           Gallery
         </h3>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
@@ -71,7 +71,7 @@ export function VillaGallery() {
             <div
               key={index}
               onClick={() => openLightbox(index)}
-              className="relative aspect-square rounded-lg overflow-hidden group cursor-pointer"
+              className="relative aspect-square rounded-2xl overflow-hidden border border-white/10 group cursor-pointer"
             >
               <Image
                 src={image.src || "/placeholder.svg"}
@@ -86,7 +86,7 @@ export function VillaGallery() {
           <Button
             onClick={() => setShowAll(!showAll)}
             variant="outline"
-            className="border-[#b8956a] text-[#b8956a] hover:bg-[#b8956a] hover:text-white"
+            className="rounded-full border-gold/40 text-gold hover:bg-gold/10 hover:text-gold"
           >
             {showAll ? (
               <>
@@ -110,7 +110,7 @@ export function VillaGallery() {
           {/* Close Button */}
           <button
             onClick={closeLightbox}
-            className="absolute top-4 right-4 text-white hover:text-[#b8956a] transition-colors z-50"
+            className="absolute top-4 right-4 text-white hover:text-gold transition-colors z-50"
           >
             <X className="w-8 h-8" />
           </button>
@@ -121,7 +121,7 @@ export function VillaGallery() {
               e.stopPropagation();
               goToPrevious();
             }}
-            className="absolute left-2 md:left-4 text-white hover:text-[#b8956a] transition-colors z-50"
+            className="absolute left-2 md:left-4 text-white hover:text-gold transition-colors z-50"
           >
             <ChevronLeft className="w-8 h-8 md:w-10 md:h-10" />
           </button>
@@ -147,7 +147,7 @@ export function VillaGallery() {
               e.stopPropagation();
               goToNext();
             }}
-            className="absolute right-2 md:right-4 text-white hover:text-[#b8956a] transition-colors z-50"
+            className="absolute right-2 md:right-4 text-white hover:text-gold transition-colors z-50"
           >
             <ChevronRight className="w-8 h-8 md:w-10 md:h-10" />
           </button>

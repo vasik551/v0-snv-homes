@@ -177,19 +177,19 @@ ${formData.message || "No additional requests"}
   if (isSubmitted) {
     return (
       <div className="text-center py-12">
-        <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-[#b8956a] flex items-center justify-center">
-          <CheckCircle className="w-8 h-8 text-black" />
+        <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-gold/10 flex items-center justify-center">
+          <CheckCircle className="w-8 h-8 text-gold" />
         </div>
-        <h3 className="font-serif text-2xl text-white mb-2">
+        <h3 className="font-display text-2xl text-foreground mb-2">
           Thank You!
         </h3>
-        <p className="text-white/80 max-w-md mx-auto">
+        <p className="text-muted-foreground max-w-md mx-auto">
           Your booking request has been received. Our team will contact you
           shortly to confirm your reservation.
         </p>
         <Button
           onClick={() => setIsSubmitted(false)}
-          className="mt-6 bg-[#b8956a] text-black hover:bg-[#a07d54] hover:text-white border-2 border-[#b8956a]"
+          className="mt-6 rounded-full px-7"
         >
           Send Another Request
         </Button>
@@ -202,25 +202,25 @@ ${formData.message || "No additional requests"}
 
       {/* Estimated Price Banner */}
       {formData.checkIn && formData.checkOut && (
-        <div className="flex items-center justify-between border-2 border-[#b8956a] rounded-lg px-5 py-4 bg-[#b8956a]/10">
+        <div className="flex items-center justify-between border border-gold/40 rounded-2xl px-5 py-4 bg-gold/10">
           {livePricing ? (
             <>
               <div>
-                <p className="text-[#b8956a] text-xs font-semibold uppercase tracking-widest mb-0.5">
+                <p className="text-gold text-xs font-semibold uppercase tracking-[0.18em] mb-0.5">
                   Estimated Price
                 </p>
-                <p className="text-white font-medium">{livePricing.label}</p>
-                <p className="text-white/60 text-xs">{livePricing.description}</p>
+                <p className="text-foreground font-medium">{livePricing.label}</p>
+                <p className="text-muted-foreground text-xs">{livePricing.description}</p>
               </div>
               <div className="text-right">
-                <p className="text-[#b8956a] font-serif text-4xl font-bold leading-none">
+                <p className="text-gold font-display text-4xl font-medium leading-none">
                   £{livePricing.price.toLocaleString()}
                 </p>
-                <p className="text-white/50 text-xs mt-1">total stay</p>
+                <p className="text-muted-foreground text-xs mt-1">total stay</p>
               </div>
             </>
           ) : (
-            <p className="text-white/70 text-sm">
+            <p className="text-muted-foreground text-sm">
               Please enquire for pricing on your selected dates.
             </p>
           )}
@@ -229,32 +229,32 @@ ${formData.message || "No additional requests"}
 
       <div className="grid sm:grid-cols-2 gap-6">
         <div className="space-y-2">
-          <Label htmlFor="firstName" className="text-white">First Name *</Label>
+          <Label htmlFor="firstName" className="text-foreground">First Name *</Label>
           <Input
             id="firstName"
             required
             placeholder="John"
             value={formData.firstName}
             onChange={handleInputChange}
-            className="bg-white text-black border-2 border-[#b8956a] focus:border-[#b8956a] focus:ring-[#b8956a]"
+            className="bg-input text-foreground border border-white/10 focus:border-gold focus:ring-gold"
           />
         </div>
         <div className="space-y-2">
-          <Label htmlFor="lastName" className="text-white">Last Name *</Label>
+          <Label htmlFor="lastName" className="text-foreground">Last Name *</Label>
           <Input
             id="lastName"
             required
             placeholder="Doe"
             value={formData.lastName}
             onChange={handleInputChange}
-            className="bg-white text-black border-2 border-[#b8956a] focus:border-[#b8956a] focus:ring-[#b8956a]"
+            className="bg-input text-foreground border border-white/10 focus:border-gold focus:ring-gold"
           />
         </div>
       </div>
 
       <div className="grid sm:grid-cols-2 gap-6">
         <div className="space-y-2">
-          <Label htmlFor="email" className="text-white">Email *</Label>
+          <Label htmlFor="email" className="text-foreground">Email *</Label>
           <Input
             id="email"
             type="email"
@@ -262,25 +262,25 @@ ${formData.message || "No additional requests"}
             placeholder="john@example.com"
             value={formData.email}
             onChange={handleInputChange}
-            className="bg-white text-black border-2 border-[#b8956a] focus:border-[#b8956a] focus:ring-[#b8956a]"
+            className="bg-input text-foreground border border-white/10 focus:border-gold focus:ring-gold"
           />
         </div>
         <div className="space-y-2">
-          <Label htmlFor="phone" className="text-white">Phone</Label>
+          <Label htmlFor="phone" className="text-foreground">Phone</Label>
           <Input
             id="phone"
             type="tel"
             placeholder="+44"
             value={formData.phone}
             onChange={handleInputChange}
-            className="bg-white text-black border-2 border-[#b8956a] focus:border-[#b8956a] focus:ring-[#b8956a]"
+            className="bg-input text-foreground border border-white/10 focus:border-gold focus:ring-gold"
           />
         </div>
       </div>
 
       <div className="space-y-2">
-        <Label htmlFor="villa" className="text-white">Property</Label>
-        <div className="bg-white/10 text-white border-2 border-[#b8956a] rounded-md px-3 py-2 font-medium">
+        <Label htmlFor="villa" className="text-foreground">Property</Label>
+        <div className="bg-card text-foreground border border-white/10 rounded-md px-3 py-2 font-medium">
           Clamp Farm Pool Barn
         </div>
         <input type="hidden" name="villa" value="Clamp Farm Pool Barn" />
@@ -288,18 +288,18 @@ ${formData.message || "No additional requests"}
 
       <div className="grid sm:grid-cols-2 gap-6">
         <div className="space-y-2">
-          <Label htmlFor="checkIn" className="text-white">Check-in Date *</Label>
+          <Label htmlFor="checkIn" className="text-foreground">Check-in Date *</Label>
           <CalendarDatePicker
             id="checkIn"
             required
             value={formData.checkIn}
             onChange={(value) => handleDateChange("checkIn", value)}
-            className="bg-white text-black border-2 border-[#b8956a] hover:bg-white/90"
+            className="bg-input text-foreground border border-white/10 hover:bg-card hover:text-foreground"
             placeholder="Select check-in date"
           />
         </div>
         <div className="space-y-2">
-          <Label htmlFor="checkOut" className="text-white">Check-out Date *</Label>
+          <Label htmlFor="checkOut" className="text-foreground">Check-out Date *</Label>
           <CalendarDatePicker
             id="checkOut"
             required
@@ -307,7 +307,7 @@ ${formData.message || "No additional requests"}
             onChange={(value) => handleDateChange("checkOut", value)}
             min={getMinCheckOutDate()}
             disabled={!formData.checkIn}
-            className="bg-white text-black border-2 border-[#b8956a] hover:bg-white/90 disabled:opacity-50 disabled:cursor-not-allowed"
+            className="bg-input text-foreground border border-white/10 hover:bg-card hover:text-foreground disabled:opacity-50 disabled:cursor-not-allowed"
             placeholder="Select check-out date"
           />
         </div>
@@ -315,15 +315,15 @@ ${formData.message || "No additional requests"}
 
       <div className="grid sm:grid-cols-2 gap-6">
         <div className="space-y-2">
-          <Label htmlFor="guests" className="text-white">Number of Guests *</Label>
+          <Label htmlFor="guests" className="text-foreground">Number of Guests *</Label>
           <Select
             value={formData.guests}
             onValueChange={(value) => handleSelectChange("guests", value)}
           >
-            <SelectTrigger className="bg-white text-black border-2 border-[#b8956a]">
+            <SelectTrigger className="bg-input text-foreground border border-white/10">
               <SelectValue placeholder="Select guests" />
             </SelectTrigger>
-            <SelectContent className="bg-white border-2 border-[#b8956a]">
+            <SelectContent className="bg-popover text-popover-foreground border border-white/10">
               {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((num) => (
                 <SelectItem key={num} value={num.toString()}>
                   {num} {num === 1 ? "Guest" : "Guests"}
@@ -333,15 +333,15 @@ ${formData.message || "No additional requests"}
           </Select>
         </div>
         <div className="space-y-2">
-          <Label htmlFor="occasion" className="text-white">Special Occasion</Label>
+          <Label htmlFor="occasion" className="text-foreground">Special Occasion</Label>
           <Select
             value={formData.occasion}
             onValueChange={(value) => handleSelectChange("occasion", value)}
           >
-            <SelectTrigger className="bg-white text-black border-2 border-[#b8956a]">
+            <SelectTrigger className="bg-input text-foreground border border-white/10">
               <SelectValue placeholder="Select occasion" />
             </SelectTrigger>
-            <SelectContent className="bg-white border-2 border-[#b8956a]">
+            <SelectContent className="bg-popover text-popover-foreground border border-white/10">
               <SelectItem value="None">None</SelectItem>
               <SelectItem value="Anniversary">Anniversary</SelectItem>
               <SelectItem value="Birthday">Birthday</SelectItem>
@@ -354,27 +354,27 @@ ${formData.message || "No additional requests"}
       </div>
 
       <div className="space-y-2">
-        <Label htmlFor="message" className="text-white">Additional Requests</Label>
+        <Label htmlFor="message" className="text-foreground">Additional Requests</Label>
         <Textarea
           id="message"
           rows={4}
           placeholder="Tell us about any special requirements, dietary needs, or requests..."
           value={formData.message}
           onChange={handleInputChange}
-          className="bg-white text-black border-2 border-[#b8956a] focus:border-[#b8956a] focus:ring-[#b8956a]"
+          className="bg-input text-foreground border border-white/10 focus:border-gold focus:ring-gold"
         />
       </div>
 
       <Button
         type="submit"
         size="lg"
-        className="w-full bg-[#b8956a] text-black font-semibold hover:bg-white hover:text-black border-2 border-[#b8956a]"
+        className="w-full rounded-full font-semibold"
         disabled={isSubmitting}
       >
         {isSubmitting ? "Sending..." : "Send Booking Request"}
       </Button>
 
-      <p className="text-xs text-white/70 text-center">
+      <p className="text-xs text-muted-foreground text-center">
         By submitting this form, you agree to our privacy policy. We&apos;ll
         respond within 24 hours.
       </p>

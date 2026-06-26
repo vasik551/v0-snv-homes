@@ -70,13 +70,13 @@ export function ManagementServicesContent() {
               className="object-cover"
               priority
             />
-            <div className="absolute inset-0 bg-black/50" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/30" />
           </div>
           <div className="relative z-10 text-center text-white px-4">
             <p className="text-sm tracking-[0.3em] uppercase text-white/70 mb-4">
               Professional Services
             </p>
-            <h1 className="font-serif text-5xl md:text-6xl font-light mb-4">
+            <h1 className="font-display text-5xl md:text-6xl font-medium mb-4">
               Property Management
             </h1>
             <p className="text-lg text-white/80 max-w-2xl mx-auto">
@@ -90,10 +90,10 @@ export function ManagementServicesContent() {
           <div className="container mx-auto px-4">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div className="space-y-6">
-                <p className="text-sm tracking-[0.3em] uppercase text-[#b8956a]">
+                <p className="text-sm tracking-[0.3em] uppercase text-gold">
                   Why Choose Us
                 </p>
-                <h2 className="font-serif text-4xl md:text-5xl font-light text-foreground leading-tight">
+                <h2 className="font-display text-4xl md:text-5xl font-medium text-foreground leading-tight">
                   Stress Free Property Management
                 </h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
@@ -112,7 +112,7 @@ export function ManagementServicesContent() {
                     const nextSection = document.querySelector('#services-section');
                     nextSection?.scrollIntoView({ behavior: 'smooth' });
                   }}
-                  className="mt-4 w-12 h-12 rounded-full border-2 border-[#b8956a] flex items-center justify-center text-[#b8956a] hover:bg-[#b8956a] hover:text-white transition-colors group"
+                  className="mt-4 w-12 h-12 rounded-full border-2 border-gold flex items-center justify-center text-gold hover:bg-gold hover:text-background transition-colors group"
                   aria-label="Scroll down"
                 >
                   <ChevronDown className="w-6 h-6 animate-bounce" />
@@ -120,7 +120,7 @@ export function ManagementServicesContent() {
               </div>
 
               <div className="relative">
-                <div className="relative aspect-[4/5] rounded-lg overflow-hidden">
+                <div className="relative aspect-[4/5] rounded-2xl overflow-hidden border border-white/10">
                   <Image
                     src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/bedrooms-ZuDJwcFOlXjRcxUHayJc9noxbSJ40o.jpeg"
                     alt="Professional Management"
@@ -128,9 +128,9 @@ export function ManagementServicesContent() {
                     className="object-cover"
                   />
                 </div>
-                <div className="absolute -bottom-6 -left-6 bg-[#b8956a] text-white p-6 rounded-lg">
-                  <p className="font-serif text-4xl font-light">Hands Off</p>
-                  <p className="text-sm text-white/80">Complete Management</p>
+                <div className="absolute -bottom-6 -left-6 bg-gold text-background p-6 rounded-2xl">
+                  <p className="font-display text-4xl font-medium">Hands Off</p>
+                  <p className="text-sm text-background/80">Complete Management</p>
                 </div>
               </div>
             </div>
@@ -141,10 +141,10 @@ export function ManagementServicesContent() {
         <section id="services-section" className="py-20 bg-secondary">
           <div className="container mx-auto px-4">
             <div className="text-center max-w-2xl mx-auto mb-16">
-              <p className="text-sm tracking-[0.3em] uppercase text-[#b8956a] mb-3">
+              <p className="text-sm tracking-[0.3em] uppercase text-gold mb-3">
                 What We Do
               </p>
-              <h2 className="font-serif text-4xl font-light text-foreground">
+              <h2 className="font-display text-4xl font-medium text-foreground">
                 Our Management Services
               </h2>
             </div>
@@ -155,12 +155,12 @@ export function ManagementServicesContent() {
                 return (
                   <div
                     key={service.title}
-                    className="bg-card p-8 rounded-lg border border-border hover:shadow-lg transition-shadow"
+                    className="bg-card p-8 rounded-2xl border border-white/10 hover:border-gold/30 transition-colors"
                   >
-                    <div className="w-12 h-12 rounded-full bg-[#b8956a]/10 flex items-center justify-center mb-4">
-                      <Icon className="w-6 h-6 text-[#b8956a]" />
+                    <div className="w-12 h-12 rounded-full bg-gold/10 flex items-center justify-center mb-4">
+                      <Icon className="w-6 h-6 text-gold" />
                     </div>
-                    <h3 className="font-serif text-xl text-foreground mb-3">
+                    <h3 className="font-display text-xl text-foreground mb-3">
                       {service.title}
                     </h3>
                     <p className="text-muted-foreground leading-relaxed">
@@ -178,7 +178,7 @@ export function ManagementServicesContent() {
           <div className="container mx-auto px-4">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div className="relative">
-                <div className="relative aspect-[4/3] rounded-lg overflow-hidden">
+                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-white/10">
                   <Image
                     src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-01-23%20at%207.19.06%20PM-XTMOF0uGuIz7Gf4qXDZjDoqatdEDz5.jpeg"
                     alt="Property Benefits"
@@ -189,23 +189,23 @@ export function ManagementServicesContent() {
               </div>
 
               <div className="space-y-6">
-                <p className="text-sm tracking-[0.3em] uppercase text-[#b8956a]">
+                <p className="text-sm tracking-[0.3em] uppercase text-gold">
                   The Benefits
                 </p>
-                <h2 className="font-serif text-4xl md:text-5xl font-light text-foreground leading-tight">
+                <h2 className="font-display text-4xl md:text-5xl font-medium text-foreground leading-tight">
                   Why Property Owners Choose Us
                 </h2>
                 <div className="space-y-4">
                   {benefits.map((benefit, index) => (
                     <div key={index} className="flex items-start gap-3">
-                      <div className="w-6 h-6 rounded-full bg-[#b8956a] flex items-center justify-center flex-shrink-0 mt-1">
-                        <span className="text-white text-sm">✓</span>
+                      <div className="w-6 h-6 rounded-full bg-gold/15 flex items-center justify-center flex-shrink-0 mt-1">
+                        <span className="text-gold text-sm">✓</span>
                       </div>
                       <p className="text-muted-foreground leading-relaxed">{benefit}</p>
                     </div>
                   ))}
                 </div>
-                <Button asChild className="bg-[#b8956a] hover:bg-[#a17f54] text-white mt-6">
+                <Button asChild className="rounded-full px-7 mt-6">
                   <Link href="/contact">Get Started</Link>
                 </Button>
               </div>
@@ -217,10 +217,10 @@ export function ManagementServicesContent() {
         <section className="py-20 bg-secondary">
           <div className="container mx-auto px-4">
             <div className="text-center max-w-2xl mx-auto mb-16">
-              <p className="text-sm tracking-[0.3em] uppercase text-[#b8956a] mb-3">
+              <p className="text-sm tracking-[0.3em] uppercase text-gold mb-3">
                 How It Works
               </p>
-              <h2 className="font-serif text-4xl font-light text-foreground">
+              <h2 className="font-display text-4xl font-medium text-foreground">
                 Our Simple Process
               </h2>
             </div>
@@ -249,10 +249,10 @@ export function ManagementServicesContent() {
                 },
               ].map((item) => (
                 <div key={item.step} className="text-center">
-                  <div className="w-16 h-16 rounded-full bg-[#b8956a] text-white flex items-center justify-center mx-auto mb-4 font-serif text-xl">
+                  <div className="w-16 h-16 rounded-full bg-gold/15 text-gold flex items-center justify-center mx-auto mb-4 font-display text-xl">
                     {item.step}
                   </div>
-                  <h3 className="font-serif text-lg text-foreground mb-2">{item.title}</h3>
+                  <h3 className="font-display text-lg text-foreground mb-2">{item.title}</h3>
                   <p className="text-sm text-muted-foreground">{item.description}</p>
                 </div>
               ))}
@@ -261,19 +261,19 @@ export function ManagementServicesContent() {
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 bg-[#b8956a] text-white">
+        <section className="py-20 bg-card border-y border-white/10">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="font-serif text-4xl md:text-5xl font-light mb-6">
+            <h2 className="font-display text-4xl md:text-5xl font-medium text-foreground mb-6">
               Ready to Maximise Your Property&apos;s Potential?
             </h2>
-            <p className="text-white/90 text-lg max-w-2xl mx-auto mb-8">
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto mb-8">
               Let us handle the details while you enjoy hassle free rental income. Contact us today for a free consultation.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button asChild size="lg" className="bg-white text-[#b8956a] hover:bg-white/90">
+              <Button asChild size="lg" className="rounded-full px-7">
                 <Link href="/contact">Get In Touch</Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white/10 bg-transparent">
+              <Button asChild size="lg" variant="outline" className="rounded-full px-7 text-foreground">
                 <Link href="/villas">View Our Properties</Link>
               </Button>
             </div>

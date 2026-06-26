@@ -3,14 +3,9 @@
 import { MapPin } from 'lucide-react';
 
 export function LocalAttractionsMap() {
-  const postcode = 'IP14 5XS';
-  
-  // Encode the search query for nearby restaurants and attractions
-  const mapEmbedUrl = `https://www.google.com/maps/embed/v1/search?key=AIzaSyBFw0Qbyq9zTFTd-tUqqo6YD6DJ&q=restaurants+attractions+near+${encodeURIComponent(postcode)}&zoom=12`;
-
   return (
     <div className="mb-16">
-      <h3 className="font-serif text-2xl font-light text-foreground mb-4 text-center">
+      <h3 className="font-display text-2xl font-medium text-foreground mb-4 text-center">
         Local Food & Attractions
       </h3>
       <p className="text-center text-muted-foreground mb-8 max-w-2xl mx-auto">
@@ -18,7 +13,7 @@ export function LocalAttractionsMap() {
       </p>
       
       {/* Map Container */}
-      <div className="relative w-full h-[500px] rounded-lg overflow-hidden border border-border shadow-lg">
+      <div className="relative w-full h-[500px] rounded-2xl overflow-hidden border border-white/10">
         <iframe
           width="100%"
           height="100%"
@@ -33,27 +28,27 @@ export function LocalAttractionsMap() {
 
       {/* Featured Local Spots */}
       <div className="grid md:grid-cols-3 gap-6 mt-8">
-        <div className="bg-card p-6 rounded-lg border border-border">
+        <div className="bg-card p-6 rounded-2xl border border-white/10">
           <div className="flex items-start gap-3">
-            <MapPin className="w-5 h-5 text-[#b8956a] flex-shrink-0 mt-1" />
+            <MapPin className="w-5 h-5 text-gold flex-shrink-0 mt-1" />
             <div>
               <h4 className="font-medium text-foreground mb-1">Stowmarket Town</h4>
               <p className="text-sm text-muted-foreground">3 miles - Market town with shops, restaurants & cafes</p>
             </div>
           </div>
         </div>
-        <div className="bg-card p-6 rounded-lg border border-border">
+        <div className="bg-card p-6 rounded-2xl border border-white/10">
           <div className="flex items-start gap-3">
-            <MapPin className="w-5 h-5 text-[#b8956a] flex-shrink-0 mt-1" />
+            <MapPin className="w-5 h-5 text-gold flex-shrink-0 mt-1" />
             <div>
               <h4 className="font-medium text-foreground mb-1">Bury St Edmunds</h4>
               <p className="text-sm text-muted-foreground">10 miles - Historic cathedral town with dining & shopping</p>
             </div>
           </div>
         </div>
-        <div className="bg-card p-6 rounded-lg border border-border">
+        <div className="bg-card p-6 rounded-2xl border border-white/10">
           <div className="flex items-start gap-3">
-            <MapPin className="w-5 h-5 text-[#b8956a] flex-shrink-0 mt-1" />
+            <MapPin className="w-5 h-5 text-gold flex-shrink-0 mt-1" />
             <div>
               <h4 className="font-medium text-foreground mb-1">Suffolk Countryside</h4>
               <p className="text-sm text-muted-foreground">Beautiful walks, nature reserves & rural attractions</p>

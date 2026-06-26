@@ -17,8 +17,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { villas } from "@/lib/villas-data";
-import { Phone, Mail, MapPin, Clock, CheckCircle, Instagram } from "lucide-react";
+import { Phone, Mail, MapPin, CheckCircle, Instagram } from "lucide-react";
 import { TbBrandTiktok } from "react-icons/tb";
 
 export default function ContactPage() {
@@ -103,13 +102,13 @@ ${formData.message || "No additional requests"}
               className="object-cover"
               priority
             />
-            <div className="absolute inset-0 bg-black/50" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/30" />
           </div>
           <div className="relative z-10 text-center text-white px-4">
-            <p className="text-sm tracking-[0.3em] uppercase text-white/70 mb-4">
+            <p className="text-sm tracking-[0.3em] uppercase text-gold mb-4">
               Get in Touch
             </p>
-            <h1 className="font-serif text-5xl md:text-6xl font-light mb-4">
+            <h1 className="font-display text-5xl md:text-6xl font-medium mb-4">
               Contact Us
             </h1>
             <p className="text-lg text-white/80 max-w-2xl mx-auto">
@@ -125,7 +124,7 @@ ${formData.message || "No additional requests"}
               {/* Contact Info */}
               <div className="lg:col-span-1 space-y-8">
                 <div>
-                  <h2 className="font-serif text-3xl font-light text-foreground mb-6">
+                  <h2 className="font-display text-3xl font-medium text-foreground mb-6">
                     Contact Information
                   </h2>
                   <p className="text-muted-foreground leading-relaxed">
@@ -135,8 +134,8 @@ ${formData.message || "No additional requests"}
 
                 <div className="space-y-6">
                   <div className="flex items-start gap-4 group">
-                    <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/20 transition-colors">
-                      <Phone className="w-5 h-5 text-primary" />
+                    <div className="w-12 h-12 rounded-full bg-gold/10 flex items-center justify-center flex-shrink-0 group-hover:bg-gold/20 transition-colors">
+                      <Phone className="w-5 h-5 text-gold" />
                     </div>
                     <div>
                       <p className="font-medium text-foreground">Phone</p>
@@ -153,8 +152,8 @@ ${formData.message || "No additional requests"}
                     href="mailto:info@snvhomes.co.uk"
                     className="flex items-start gap-4 group"
                   >
-                    <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/20 transition-colors">
-                      <Mail className="w-5 h-5 text-primary" />
+                    <div className="w-12 h-12 rounded-full bg-gold/10 flex items-center justify-center flex-shrink-0 group-hover:bg-gold/20 transition-colors">
+                      <Mail className="w-5 h-5 text-gold" />
                     </div>
                     <div>
                       <p className="font-medium text-foreground">Email</p>
@@ -165,8 +164,8 @@ ${formData.message || "No additional requests"}
                   </a>
 
                   <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
-                      <MapPin className="w-5 h-5 text-primary" />
+                    <div className="w-12 h-12 rounded-full bg-gold/10 flex items-center justify-center flex-shrink-0">
+                      <MapPin className="w-5 h-5 text-gold" />
                     </div>
                     <div>
                       <p className="font-medium text-foreground">Location</p>
@@ -187,8 +186,8 @@ ${formData.message || "No additional requests"}
                   </div>
                 </div>
 
-                <div className="pt-8 border-t border-border">
-                  <h3 className="font-serif text-xl font-light text-foreground mb-4">
+                <div className="pt-8 border-t border-white/10">
+                  <h3 className="font-display text-xl font-medium text-foreground mb-4">
                     Follow Us
                   </h3>
                   <div className="flex gap-4">
@@ -197,7 +196,7 @@ ${formData.message || "No additional requests"}
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label="Instagram"
-                      className="w-12 h-12 rounded-full border border-border flex items-center justify-center text-muted-foreground hover:text-foreground hover:border-primary transition-colors"
+                      className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-muted-foreground hover:text-foreground hover:border-gold transition-colors"
                     >
                       <Instagram className="w-6 h-6" />
                     </a>
@@ -206,7 +205,7 @@ ${formData.message || "No additional requests"}
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label="TikTok"
-                      className="w-12 h-12 rounded-full border border-border flex items-center justify-center text-muted-foreground hover:text-foreground hover:border-primary transition-colors"
+                      className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-muted-foreground hover:text-foreground hover:border-gold transition-colors"
                     >
                       <TbBrandTiktok className="w-6 h-6" />
                     </a>
@@ -219,8 +218,8 @@ ${formData.message || "No additional requests"}
 
               {/* Booking Form */}
               <div className="lg:col-span-2">
-                <div className="bg-card rounded-xl shadow-lg p-8 border border-border">
-                  <h2 className="font-serif text-3xl font-light text-foreground mb-2">
+                <div className="bg-card rounded-2xl p-8 border border-white/10">
+                  <h2 className="font-display text-3xl font-medium text-foreground mb-2">
                     Book Your Stay
                   </h2>
                   <p className="text-muted-foreground mb-8">
@@ -230,10 +229,10 @@ ${formData.message || "No additional requests"}
 
                   {isSubmitted ? (
                     <div className="text-center py-12">
-                      <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-primary/10 flex items-center justify-center">
-                        <CheckCircle className="w-8 h-8 text-primary" />
+                      <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-gold/10 flex items-center justify-center">
+                        <CheckCircle className="w-8 h-8 text-gold" />
                       </div>
-                      <h3 className="font-serif text-2xl text-foreground mb-2">
+                      <h3 className="font-display text-2xl text-foreground mb-2">
                         Thank You!
                       </h3>
                       <p className="text-muted-foreground max-w-md mx-auto">
@@ -243,7 +242,7 @@ ${formData.message || "No additional requests"}
                       <Button
                         onClick={() => setIsSubmitted(false)}
                         variant="outline"
-                        className="mt-6"
+                        className="mt-6 rounded-full px-7"
                       >
                         Send Another Request
                       </Button>
@@ -321,6 +320,7 @@ ${formData.message || "No additional requests"}
                             id="checkIn"
                             type="date"
                             required
+                            className="[color-scheme:dark]"
                             value={formData.checkIn}
                             onChange={handleInputChange}
                           />
@@ -331,6 +331,7 @@ ${formData.message || "No additional requests"}
                             id="checkOut"
                             type="date"
                             required
+                            className="[color-scheme:dark]"
                             value={formData.checkOut}
                             onChange={handleInputChange}
                           />
@@ -393,7 +394,7 @@ ${formData.message || "No additional requests"}
                       <Button
                         type="submit"
                         size="lg"
-                        className="w-full"
+                        className="w-full rounded-full"
                         disabled={isSubmitting}
                       >
                         {isSubmitting ? "Sending..." : "Send Booking Request"}

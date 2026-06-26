@@ -11,6 +11,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Calendar, Users, PoundSterling, Info } from "lucide-react";
+import { GlassPanel } from "@/components/ui/glass-panel";
 import { CalendarDatePicker } from "@/components/calendar-date-picker";
 import { isDateUnavailable, hasUnavailableDatesInRange } from "@/lib/unavailable-dates";
 import { calculatePrice } from "@/lib/pricing";
@@ -78,8 +79,8 @@ export function QuickBookingWidget({ onBookingClick }: QuickBookingWidgetProps) 
   };
 
   return (
-    <div className="bg-white p-8 rounded-lg shadow-lg border-2 border-[#b8956a]">
-      <h3 className="font-serif text-2xl text-foreground mb-6 text-center">
+    <GlassPanel className="p-8">
+      <h3 className="font-display text-2xl text-foreground mb-6 text-center">
         Check Availability
       </h3>
       
@@ -87,7 +88,7 @@ export function QuickBookingWidget({ onBookingClick }: QuickBookingWidgetProps) 
         {/* Check-in Date */}
         <div className="space-y-2">
           <Label htmlFor="widget-checkIn" className="text-sm font-medium flex items-center gap-2">
-            <Calendar className="w-4 h-4 text-[#b8956a]" />
+            <Calendar className="w-4 h-4 text-gold" />
             Check-in
           </Label>
           <CalendarDatePicker
@@ -95,7 +96,7 @@ export function QuickBookingWidget({ onBookingClick }: QuickBookingWidgetProps) 
             value={checkIn}
             onChange={handleCheckInChange}
             min={new Date().toISOString().split('T')[0]}
-            className="border-2 border-[#b8956a]/30 hover:border-[#b8956a]"
+            className="border border-white/10 hover:border-gold/60 [color-scheme:dark]"
             placeholder="Select date"
           />
         </div>
@@ -103,7 +104,7 @@ export function QuickBookingWidget({ onBookingClick }: QuickBookingWidgetProps) 
         {/* Check-out Date */}
         <div className="space-y-2">
           <Label htmlFor="widget-checkOut" className="text-sm font-medium flex items-center gap-2">
-            <Calendar className="w-4 h-4 text-[#b8956a]" />
+            <Calendar className="w-4 h-4 text-gold" />
             Check-out
           </Label>
           <CalendarDatePicker
@@ -112,7 +113,7 @@ export function QuickBookingWidget({ onBookingClick }: QuickBookingWidgetProps) 
             onChange={handleCheckOutChange}
             min={getMinCheckOutDate()}
             disabled={!checkIn}
-            className="border-2 border-[#b8956a]/30 hover:border-[#b8956a] disabled:opacity-50"
+            className="border border-white/10 hover:border-gold/60 disabled:opacity-50 [color-scheme:dark]"
             placeholder="Select date"
           />
         </div>
@@ -120,14 +121,14 @@ export function QuickBookingWidget({ onBookingClick }: QuickBookingWidgetProps) 
         {/* Number of Guests */}
         <div className="space-y-2">
           <Label htmlFor="widget-guests" className="text-sm font-medium flex items-center gap-2">
-            <Users className="w-4 h-4 text-[#b8956a]" />
+            <Users className="w-4 h-4 text-gold" />
             Guests
           </Label>
           <Select value={guests} onValueChange={setGuests}>
-            <SelectTrigger className="border-2 border-[#b8956a]/30 focus:border-[#b8956a]">
+            <SelectTrigger className="border border-white/10 focus:border-gold/60">
               <SelectValue placeholder="Select guests" />
             </SelectTrigger>
-            <SelectContent className="bg-white">
+            <SelectContent className="bg-popover">
               {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((num) => (
                 <SelectItem key={num} value={num.toString()}>
                   {num} {num === 1 ? "Guest" : "Guests"}
@@ -142,23 +143,23 @@ export function QuickBookingWidget({ onBookingClick }: QuickBookingWidgetProps) 
       {checkIn && checkOut && (
         <div className="mb-4">
           {pricing ? (
-            <div className="flex items-center justify-between bg-black rounded-lg px-5 py-4 border-2 border-[#b8956a]">
+            <div className="flex items-center justify-between bg-black rounded-xl px-5 py-4 border border-gold/40">
               <div>
-                <p className="text-[#b8956a] text-sm font-medium uppercase tracking-wider">
+                <p className="text-gold text-sm font-medium uppercase tracking-wider">
                   {pricing.label}
                 </p>
                 <p className="text-white/70 text-xs">{pricing.description}</p>
               </div>
               <div className="text-right">
-                <p className="text-[#b8956a] font-serif text-3xl font-semibold">
+                <p className="text-gold font-display text-3xl font-semibold">
                   £{pricing.price.toLocaleString()}
                 </p>
                 <p className="text-white/50 text-xs">total</p>
               </div>
             </div>
           ) : (
-            <div className="flex items-center gap-2 bg-black/5 rounded-lg px-4 py-3 border border-[#b8956a]/30">
-              <Info className="w-4 h-4 text-[#b8956a] shrink-0" />
+            <div className="flex items-center gap-2 bg-white/[0.04] rounded-xl px-4 py-3 border border-white/10">
+              <Info className="w-4 h-4 text-gold shrink-0" />
               <p className="text-sm text-muted-foreground">
                 Please enquire for pricing on your selected dates.
               </p>
@@ -170,10 +171,10 @@ export function QuickBookingWidget({ onBookingClick }: QuickBookingWidgetProps) 
       <Button
         onClick={handleEnquire}
         size="lg"
-        className="w-full bg-[#b8956a] text-white hover:bg-[#a07d54] font-semibold"
+        className="w-full rounded-full font-semibold"
       >
         Enquire Today
       </Button>
-    </div>
+    </GlassPanel>
   );
 }
